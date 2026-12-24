@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application android:label="RTX Booster" android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+    <activity android:name=".MainActivity" android:exported="true"
+      android:configChanges="density|screenSize|smallestScreenSize|screenLayout|orientation">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN"/>
+        <category android:name="android.intent.category.LAUNCHER"/>
+      </intent-filter>
+    </activity>
+    <provider android:name="rikka.shizuku.ShizukuProvider" android:authorities="${applicationId}.shizuku"
+      android:exported="true" android:multiprocess="false" android:enabled="true"
+      android:permission="android.permission.INTERACT_ACROSS_USERS_FULL"/>
+  </application>
+</manifest>
